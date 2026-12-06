@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="brand" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0b1220"/>
+  <rect x="5" y="5" width="54" height="54" rx="13" fill="url(#brand)"/>
+  <circle cx="32" cy="32" r="23" fill="#0f1724" stroke="#e6eef8" stroke-opacity=".18" stroke-width="2"/>
+  <text x="32" y="38.5" fill="#e6eef8" font-family="Arial, sans-serif" font-size="20" font-weight="800" text-anchor="middle" letter-spacing="1">NAE</text>
+</svg>
